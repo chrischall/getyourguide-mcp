@@ -1,5 +1,5 @@
 import type { McpServer } from '@modelcontextprotocol/server';
-import { EdgeBlockedError, readEnvVar } from '@chrischall/mcp-utils';
+import { EdgeBlockedError, messageOf, readEnvVar } from '@chrischall/mcp-utils';
 import { registerCredentialHealthcheckTool } from '@chrischall/mcp-utils/healthcheck';
 import type { GYGClient } from '../client.js';
 
@@ -43,7 +43,7 @@ export function classifyGygError(err: unknown): { kind: string; hint?: string } 
   if (err instanceof EdgeBlockedError) return undefined;
   // Search message AND hint: client.ts carries the actionable text on `.hint`
   // and a formatted status summary on `.message`.
-  const message = err instanceof Error ? err.message : String(err);
+  const message = messageOf(err);
   const hint =
     typeof (err as { hint?: unknown })?.hint === 'string' ? (err as { hint: string }).hint : '';
   const text = `${message}\n${hint}`;

@@ -11,8 +11,8 @@ conventions; this file covers only what's specific here.
 
 ```bash
 npm install
-npm run build          # tsc + esbuild bundle → dist/ (bin: dist/index.js, mcpb: dist/bundle.js)
-npm test               # tsc typecheck + vitest run
+npm run build          # tsc + mcp-utils-bundle → dist/ (bin: dist/index.js, mcpb: dist/bundle.js)
+npm test               # tsc typecheck (src + tests) + vitest run
 npm run test:coverage  # the CI gate: tsc typecheck, then 100% lines/branches/functions/statements on src/ (index.ts excluded)
 npx vitest run tests/client.test.ts   # single file
 ```
@@ -67,8 +67,8 @@ break. Watch the grammar split: classic endpoints take `cnt_language`
   `formatApiError` (redact THEN truncate) — never echo the key.
 - 100% coverage is enforced by `npm run test:coverage` (CI runs it). New
   branches need tests; genuinely-unreachable guards get `/* v8 ignore */`.
-- Versioning: release-please owns every version field (`src/version.ts` +
-  manifests via `extra-files`); `tests/version-sync.test.ts` guards drift.
+- Versioning, version-carrying files and server.json limits: see
+  `chrischall/workflows` `docs/fleet-conventions.md`.
 
 <!-- pr-workflow:v3 -->
 ## Pull requests & release notes
