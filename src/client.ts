@@ -20,6 +20,7 @@ import {
   formatApiError,
   loadDotenvSafely,
   McpToolError,
+  messageOf,
   readEnvVar,
   readIntEnv,
   requireEnvVar,
@@ -243,7 +244,7 @@ export class GYGClient {
       // path-naming, actionable shape as every HTTP failure. The original text
       // stays in the message ("timed out", "fetch failed") so the shared
       // healthcheck ladder still tells timeout from transport.
-      const detail = err instanceof Error ? err.message : String(err);
+      const detail = messageOf(err);
       throw new McpToolError(`GetYourGuide request failed for GET ${path}: ${detail}`, {
         hint: err instanceof RequestTimeoutError ? TIMEOUT_HINT : NETWORK_HINT,
         cause: err,
