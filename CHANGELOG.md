@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.2.1](https://github.com/chrischall/getyourguide-mcp/compare/v2.2.0...v2.2.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* adopt mcp-utils 3.13 shared kit (brief view, mint hints, bridge port) ([#160](https://github.com/chrischall/getyourguide-mcp/issues/160)) ([b7bd4c4](https://github.com/chrischall/getyourguide-mcp/commit/b7bd4c4a28a180d110bc8e01655e3e376e69dfd6))
+* **deps:** bump @chrischall/mcp-utils from 3.4.0 to 3.4.1 in the production-dependencies group ([#151](https://github.com/chrischall/getyourguide-mcp/issues/151)) ([0e6635c](https://github.com/chrischall/getyourguide-mcp/commit/0e6635c541f5504a97506d5f3dfcb64e0343c3a5))
+* **deps:** bump @chrischall/mcp-utils from 3.8.1 to 3.9.0 in the production-dependencies group ([#155](https://github.com/chrischall/getyourguide-mcp/issues/155)) ([a0c0848](https://github.com/chrischall/getyourguide-mcp/commit/a0c08480a727b45ceffd6c0690d2da27b43761ce))
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 in the security group across 1 directory ([#159](https://github.com/chrischall/getyourguide-mcp/issues/159)) ([a45d936](https://github.com/chrischall/getyourguide-mcp/commit/a45d9362282bb2dafd3fa62c357988eccf54123a))
+* **deps:** bump the production-dependencies group with 2 updates ([#153](https://github.com/chrischall/getyourguide-mcp/issues/153)) ([caa6389](https://github.com/chrischall/getyourguide-mcp/commit/caa63897877fdece46bf5dcd65f1e61db6bb3d96))
+
 ## [2.2.0](https://github.com/chrischall/getyourguide-mcp/compare/v2.1.8...v2.2.0) (2026-11-04)
 
 
