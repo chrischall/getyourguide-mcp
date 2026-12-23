@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.2.2](https://github.com/chrischall/getyourguide-mcp/compare/v2.2.1...v2.2.2) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** bump @chrischall/mcp-utils to 3.17.1 ([#167](https://github.com/chrischall/getyourguide-mcp/issues/167)) ([bac75ab](https://github.com/chrischall/getyourguide-mcp/commit/bac75abbf5e4a4004abfe9099bb01b767f5bd0a4))
+* **deps:** bump the MCP SDK to 2.6.0 ([#169](https://github.com/chrischall/getyourguide-mcp/issues/169)) ([2af44bd](https://github.com/chrischall/getyourguide-mcp/commit/2af44bd4050557b5c720532b097b41b99c23578d))
+
 ## [2.2.1](https://github.com/chrischall/getyourguide-mcp/compare/v2.2.0...v2.2.1) (2026-12-20)
 
 
